@@ -693,6 +693,18 @@ public class TypeFactory {
         return null;
     }
 
+    TypeMirror getCollectionType() {
+        return collectionType;
+    }
+
+    TypeMirror getMapType() {
+        return mapType;
+    }
+
+    TypeMirror getStreamType() {
+        return streamType;
+    }
+
     public Type effectiveResultTypeFor( Type type, BuilderGem builder ) {
         if ( type != null ) {
             BuilderInfo builderInfo = findBuilder( type.getTypeMirror(), builder, false );
